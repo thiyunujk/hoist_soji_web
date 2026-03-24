@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Hoist Shoji</title>
+    <meta name="description" content="Based in Kumiyama, Kyoto, Hoist Shoji delivers nationwide hoist crane services—from manufacturing to inspection.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-header {
+            padding-top: calc(80px + var(--spacing-lg));
+            padding-bottom: var(--spacing-md);
+            background-color: var(--bg-color);
+            text-align: center;
+        }
+        .about-content {
+            padding: var(--spacing-md) 0 var(--spacing-xl);
+        }
+        .company-profile {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            padding: var(--spacing-lg);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .profile-row {
+            display: flex;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1.5rem 0;
+        }
+        .profile-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .profile-label {
+            flex: 0 0 150px;
+            font-weight: 600;
+            color: var(--text-gray);
+        }
+        .profile-value {
+            flex: 1;
+            color: var(--text-black);
+        }
+        @media (max-width: 600px) {
+            .profile-row {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            .profile-label {
+                flex: none;
+            }
+        }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            margin-left: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="emergency-bar">
+        <a href="tel:090-3616-3247">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span class="jp-text" data-i18n="nav.emergency">緊急対応・サポート: 090-3616-3247</span>
+        </a>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <span class="jp-text" data-i18n="nav.company.name"><span>Hoist</span> Shoji</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">ホーム</a></li>
+                <li><a href="services.html" data-i18n="nav.services">事業内容</a></li>
+                <li><a href="about.html" class="active" data-i18n="nav.about">会社概要</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">お問い合わせ</a></li>
+                <li class="nav-actions">
+                    <button class="lang-switcher" id="langToggle">EN</button>
+                </li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <header class="about-header fade-on-scroll">
+            <div class="container">
+                <h1 class="jp-text" style="color: var(--main-blue-static); font-size: 1.5rem; margin-bottom: 0.5rem; font-weight: 500;" data-i18n="about.title.badge">会社概要</h1>
+                <h2 style="font-size: clamp(2.5rem, 4vw, 3.5rem);" data-i18n="about.title.main">私たちについて</h2>
+                <div style="width: 40px; height: 3px; background-color: var(--accent-gold); margin: 1.5rem auto 0; border-radius: 2px;"></div>
+            </div>
+        </header>
+
+        <section class="about-content">
+            <div class="container fade-on-scroll">
+                
+                <div style="text-align: center; max-width: 700px; margin: 0 auto 4rem;">
+                    <p class="jp-text" style="font-size: 1.2rem; color: var(--text-gray); margin-bottom: 2rem;" data-i18n="about.intro">
+                        京都府久御山町を拠点に、クレーンの製造から保守点検まで、お客様の安全と効率を第一に考えたサービスを提供しております。
+                    </p>
+                </div>
+
+                <!-- Company Vision -->
+                <div style="text-align: center; max-width: 800px; margin: 0 auto 5rem; padding: 3rem; background: linear-gradient(135deg, rgba(30, 129, 176, 0.03) 0%, rgba(230, 179, 37, 0.05) 100%); border-radius: var(--border-radius-lg); border: 1px solid rgba(0,0,0,0.02); box-shadow: 0 10px 30px rgba(0,0,0,0.02);">
+                    <h3 style="color: var(--main-blue-static); font-size: 1rem; margin-bottom: 2rem; letter-spacing: 0.1em; text-transform: uppercase;" data-i18n="vision.title">企業理念</h3>
+                    <p class="jp-text" style="font-size: 1.4rem; font-weight: 600; color: var(--text-black); margin-bottom: 2rem; line-height: 1.6;" data-i18n="vision.quote">
+                        「技術の真価は、現場の安全に宿る。」
+                    </p>
+                    <p class="jp-text" style="font-size: 1.05rem; color: var(--text-gray); line-height: 2; margin: 0 auto;" data-i18n="vision.text">
+                        私たちは、単なるメンテナンス会社ではありません。<br>クレーン設計の専門知識を持つエンジニア集団として、京都・久御山の地から日本のモノづくりを支えています。<br>ミリ単位の精度にこだわり、一つひとつの部品に「安心」を込めること。それが、株式会社ホイスト商事の使命です。
+                    </p>
+                </div>
+
+                <div class="company-profile jp-text">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 2rem; text-align: center; color: var(--main-blue-static);" data-i18n="profile.title">会社情報</h3>
+                    
+                    <div class="profile-row">
+                        <div class="profile-label"><span data-i18n="profile.name.label">会社名</span> <span style="font-family: var(--font-en); font-size: 0.85rem; display: block; font-weight: 400; color: #a1a1a6;" data-i18n="profile.name.en">Company Name</span></div>
+                        <div class="profile-value" data-i18n="profile.name.val">
+                            株式会社ホイスト商事
+                        </div>
+                    </div>
+                    
+                    <div class="profile-row">
+                        <div class="profile-label"><span data-i18n="profile.rep.label">代表取締役</span> <span style="font-family: var(--font-en); font-size: 0.85rem; display: block; font-weight: 400; color: #a1a1a6;" data-i18n="profile.rep.en">Representative</span></div>
+                        <div class="profile-value" data-i18n="profile.rep.val">
+                            五十嵐 薫
+                        </div>
+                    </div>
+                    
+                    <div class="profile-row">
+                        <div class="profile-label"><span data-i18n="profile.loc.label">所在地</span> <span style="font-family: var(--font-en); font-size: 0.85rem; display: block; font-weight: 400; color: #a1a1a6;" data-i18n="profile.loc.en">Location</span></div>
+                        <div class="profile-value" data-i18n="profile.loc.val">
+                            〒613-0024<br>
+                            京都府久世郡久御山町
+                        </div>
+                    </div>
+                    
+                    <div class="profile-row">
+                        <div class="profile-label"><span data-i18n="profile.phone.label">電話番号</span> <span style="font-family: var(--font-en); font-size: 0.85rem; display: block; font-weight: 400; color: #a1a1a6;" data-i18n="profile.phone.en">Phone</span></div>
+                        <div class="profile-value" style="font-family: var(--font-en);">
+                            <a href="tel:075-757-8188" style="color: var(--text-black); text-decoration: none;">075-757-8188</a>
+                        </div>
+                    </div>
+
+                    <div class="profile-row">
+                        <div class="profile-label"><span data-i18n="profile.biz.label">事業内容</span> <span style="font-family: var(--font-en); font-size: 0.85rem; display: block; font-weight: 400; color: #a1a1a6;" data-i18n="profile.biz.en">Business Lines</span></div>
+                        <div class="profile-value">
+                            <ul style="list-style-position: inside; color: var(--text-gray);">
+                                <li data-i18n="profile.biz.val1">クレーン製造・販売</li>
+                                <li data-i18n="profile.biz.val2">クレーン設置工事</li>
+                                <li data-i18n="profile.biz.val3">クレーン保守・点検</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="profile-row">
+                        <div class="profile-label"><span data-i18n="profile.lic.label">許認可</span> <span style="font-family: var(--font-en); font-size: 0.85rem; display: block; font-weight: 400; color: #a1a1a6;" data-i18n="profile.lic.en">Licenses</span></div>
+                        <div class="profile-value">
+                            <div style="margin-bottom: 0.5rem;" data-i18n="profile.lic.val1">
+                                とび・土工工事業 許可番号：第42881号
+                            </div>
+                            <div data-i18n="profile.lic.val2">
+                                クレーン等性能検査代行 許可番号：08-01/03
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Address -->
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">Hoist <span>Shoji</span></a>
+                    <p class="jp-text" data-i18n="footer.address">
+                        〒613-0024<br>
+                        京都府久世郡久御山町
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4 data-i18n="footer.nav">Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html" data-i18n="nav.services">事業内容</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">会社概要</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Legal Licenses -->
+                <div class="footer-col">
+                    <h4 class="jp-text" data-i18n="footer.legal">許認可・登録</h4>
+                    <ul>
+                        <li class="jp-text" data-i18n="footer.license1" style="color: #a1a1a6;">製造許可 第08-01/03号</li>
+                        <li class="jp-text" data-i18n="footer.license2" style="color: #a1a1a6;">建設業許可 第42881号</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Emergency Button -->
+                <div class="footer-col">
+                    <h4 data-i18n="footer.support">24/7 Support</h4>
+                    <p class="jp-text" data-i18n="footer.emergency_desc" style="font-size: 0.85rem; margin-bottom: 1rem;">クレーンの緊急トラブルに24時間対応いたします。</p>
+                    <a href="tel:090-3616-3247" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 1rem 0;" data-i18n="footer.emergency_btn">
+                        緊急対応ダイヤル
+                    </a>
+                </div>
+            </div>
+
+            <!-- Responsive Map Placeholder -->
+            <div class="footer-map-container" aria-label="Map location of Hoist Shoji in Kumiyama, Kyoto">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.600992282581!2d135.73874621158748!3d34.89136457273934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60011b0003a009bb%3A0x98f703576e947faa!2sHoist%20Shoji%20Co.%2C%20Ltd!5e0!3m2!1sen!2sjp!4v1774324394170!5m2!1sen!2sjp" width="100%" height="250" style="border:0; display: block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer.rights">&copy; 2026 Hoist Shoji Co., Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

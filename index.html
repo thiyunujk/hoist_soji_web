@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoist Shoji | Kyoto's Hoist Crane Specialists</title>
+    <meta name="description" content="From Manufacturing to Inspection — Kyoto-based, serving all of Japan. Explore our services including custom manufacturing, sales, installation, and inspection.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            margin-left: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="emergency-bar">
+        <a href="tel:090-3616-3247">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span class="jp-text" data-i18n="nav.emergency">緊急対応・サポート: 090-3616-3247</span>
+        </a>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <span class="jp-text" data-i18n="nav.company.name"><span>Hoist</span> Shoji</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" data-i18n="nav.home">ホーム</a></li>
+                <li><a href="services.html" data-i18n="nav.services">事業内容</a></li>
+                <li><a href="about.html" data-i18n="nav.about">会社概要</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">お問い合わせ</a></li>
+                <li class="nav-actions">
+                    <button class="lang-switcher" id="langToggle">EN</button>
+                </li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero fade-on-scroll">
+            <div class="container">
+                <h1 class="jp-text hero-title-top" style="font-size: clamp(1.5rem, 3vw, 2.5rem); margin-bottom: 0.5rem; font-weight: 500;" data-i18n="hero.badge">クレーンの製造から保守点検まで</h1>
+                <h1 class="hero-title-main" style="margin-bottom: 1.5rem;" data-i18n="hero.title">京都のホイストクレーン専門家</h1>
+                <p class="hero-desc" data-i18n="hero.desc">最適な安全性とパフォーマンスを実現する、信頼性の高い昇降ソリューションをご提供いたします。京都府久御山町を拠点に全国へ。</p>
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn btn-primary" data-i18n="btn.contact">お問い合わせ</a>
+                    <a href="services.html" class="btn btn-outline hero-btn-outline" data-i18n="btn.services">サービス紹介</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="partners">
+            <div class="container fade-on-scroll">
+                <h3 class="jp-text" data-i18n="home.partners.title">信頼と実績 — パートナー企業</h3>
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <!-- Group 1 -->
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_hitachi.webp" alt="Hitachi"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_kito.webp" alt="Kito"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_mitsubishi.webp" alt="Mitsubishi"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_nipponhoist.webp" alt="Nippon Hoist"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_kamiuchi.webp" alt="Kamiuchi"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_aktio.webp" alt="Aktio"></div>
+                        <div class="carousel-logo-wrapper"><img src="photos/elephant 400x120px.png" alt="Elephant"></div>
+                        <!-- Group 2 (Duplicate for infinite seamless loop) -->
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_hitachi.webp" alt="Hitachi"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_kito.webp" alt="Kito"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_mitsubishi.webp" alt="Mitsubishi"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_nipponhoist.webp" alt="Nippon Hoist"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_kamiuchi.webp" alt="Kamiuchi"></div>
+                        <div class="carousel-logo-wrapper"><img src="assets/images/logo_aktio.webp" alt="Aktio"></div>
+                        <div class="carousel-logo-wrapper"><img src="photos/elephant 400x120px.png" alt="Elephant"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Expertise Section -->
+        <section class="expertise-section">
+            <div class="container fade-on-scroll">
+                <h2 class="text-center jp-text" style="font-size: 2.5rem; margin-bottom: 3rem; color: var(--text-black);" data-i18n="obj.expertise.badge">事業内容</h2>
+                
+                <div class="expertise-grid">
+                    <!-- Pillar 1 -->
+                    <div class="expertise-card">
+                        <img src="assets/images/exp_mfg.webp" alt="Crane Manufacturing">
+                        <div class="text-content">
+                            <h3 class="jp-text" data-i18n="obj.expertise.title">クレーン製造・設計</h3>
+                            <p class="jp-text" data-i18n="obj.expertise.desc">工場のレイアウトに合わせた最適なクレーンを設計・製造します。長年のエンジニアリングの知見を活かし、安全性と作業効率を最大化するオーダーメイドの提案を行います。</p>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 2 -->
+                    <div class="expertise-card">
+                        <img src="assets/images/exp_insp.webp" alt="Crane Inspection">
+                        <div class="text-content">
+                            <h3 class="jp-text" data-i18n="obj.inspect.title">法定点検・性能検査</h3>
+                            <p class="jp-text" data-i18n="obj.inspect.desc">労働安全衛生法に基づく月例・年次点検を確実に実施します。（京都府知事許可 第08-01/03号）法的コンプライアンスを遵守し、労働災害を未然に防ぎます。</p>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 3 -->
+                    <div class="expertise-card">
+                        <img src="assets/images/exp_maint.webp" alt="Crane Maintenance">
+                        <div class="text-content">
+                            <h3 class="jp-text" data-i18n="obj.maint.title">保守メンテナンス・修理</h3>
+                            <p class="jp-text" data-i18n="obj.maint.desc">突発的な故障やトラブルに対し、迅速に対応いたします。消耗品の交換から大規模なオーバーホールまで、クレーンの寿命を延ばし、工場のダウンタイムを最小限に抑えます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Advantage Section -->
+        <section class="advantage-section">
+            <div class="advantage-overlay"></div>
+            <div class="container fade-on-scroll">
+                <h2 class="text-center jp-text" style="font-size: 2.5rem; margin-bottom: 4rem; color: var(--text-black);" data-i18n="adv.title">ホイスト商事が選ばれる理由</h2>
+                
+                <div class="advantage-grid">
+                    <!-- Point 1 -->
+                    <div class="advantage-card">
+                        <img src="icon/Engineer-Driven Precision.png" alt="Engineer-Driven Precision">
+                        <h3 class="jp-text" style="font-size: 1.25rem; margin-bottom: 1rem;" data-i18n="adv.1.title">設計エンジニアの視点</h3>
+                        <p class="jp-text" style="color: var(--text-gray); line-height: 1.6;" data-i18n="adv.1.desc">クレーン設計の専門知識を持つエンジニアが、現場のレイアウトや動線に合わせて最適なシステムを構築・保守します。単なる修理ではなく、根本的な改善を提案します。</p>
+                    </div>
+
+                    <!-- Point 2 -->
+                    <div class="advantage-card">
+                        <img src="icon/Absolute Safety Compliance.png" alt="Absolute Safety Compliance">
+                        <h3 class="jp-text" style="font-size: 1.25rem; margin-bottom: 1rem;" data-i18n="adv.2.title">法的基準を凌駕する安全性</h3>
+                        <p class="jp-text" style="color: var(--text-gray); line-height: 1.6;" data-i18n="adv.2.desc">労働安全衛生法を厳格に遵守。検査実施から複雑な法的書類の作成まで、コンプライアンスを完全にサポートし、経営者の皆様に安心をお届けします。</p>
+                    </div>
+
+                    <!-- Point 3 -->
+                    <div class="advantage-card">
+                        <img src="icon/Nationwide Agility.png" alt="Nationwide Agility">
+                        <h3 class="jp-text" style="font-size: 1.25rem; margin-bottom: 1rem;" data-i18n="adv.3.title">京都を拠点に、日本全国へ</h3>
+                        <p class="jp-text" style="color: var(--text-gray); line-height: 1.6;" data-i18n="adv.3.desc">当社のエンジニアリングハブは京都・久御山にありますが、出張対応エリアは日本全国です。お客様の工場がどこにあっても、最高品質の技術と機動力をお約束します。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equipment & Solutions Bento Box -->
+        <section class="equipment-section" style="padding: 6rem 0; background-color: var(--bg-light);">
+            <div class="container fade-on-scroll">
+                <h2 class="text-center jp-text" style="font-size: 2.5rem; margin-bottom: 4rem; color: var(--text-black);" data-i18n="gall.title">取扱製品・ソリューション</h2>
+                
+                <div class="bento-grid">
+                    <!-- Item 1 (Spans 2 columns) -->
+                    <div class="bento-item bento-span-2">
+                        <img src="assets/images/bento_overhead.webp" alt="Heavy-duty overhead factory crane installation" class="bento-img">
+                        <div class="bento-overlay">
+                            <h3 class="jp-text bento-title" data-i18n="gall.1.title">天井クレーン</h3>
+                            <p class="jp-text bento-desc" data-i18n="gall.1.desc">工場の天井空間を有効活用し、大荷重の搬送を可能にするクレーンの設計・施工。</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 (Spans 1 column) -->
+                    <div class="bento-item bento-span-1">
+                        <img src="assets/images/bento_jib.webp" alt="360-degree rotating jib crane" class="bento-img">
+                        <div class="bento-overlay">
+                            <h3 class="jp-text bento-title" data-i18n="gall.2.title">ジブクレーン</h3>
+                            <p class="jp-text bento-desc" data-i18n="gall.2.desc">360度の旋回が可能。限られた作業スペースでの効率的な吊り上げ作業に最適。</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 (Spans 1 column) -->
+                    <div class="bento-item bento-span-1">
+                        <img src="assets/images/bento_gantry.webp" alt="Outdoor gantry crane structural lift" class="bento-img">
+                        <div class="bento-overlay">
+                            <h3 class="jp-text bento-title" data-i18n="gall.3.title">橋形クレーン</h3>
+                            <p class="jp-text bento-desc" data-i18n="gall.3.desc">屋外の資材置き場や、天井走行レールのない場所での重量物搬送に。</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 (Spans 2 columns) -->
+                    <div class="bento-item bento-span-2">
+                        <img src="assets/images/bento_hoist.webp" alt="Industrial electric hoist and chain block system" class="bento-img">
+                        <div class="bento-overlay">
+                            <h3 class="jp-text bento-title" data-i18n="gall.4.title">電気ホイスト・チェーンブロック</h3>
+                            <p class="jp-text bento-desc" data-i18n="gall.4.desc">世界一流メーカー（キトー、三菱、日立等）の製品販売と精密なメンテナンス。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        </section>
+
+        <!-- Common Challenges Accordion -->
+        <section class="challenges-section" style="padding: 6rem 0; background-color: #ffffff;">
+            <div class="container fade-on-scroll">
+                <header style="text-align: center; margin-bottom: 4rem;">
+                    <h2 class="jp-text" style="color: var(--main-blue-static); font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: 500;" data-i18n="chal.badge">直面する課題</h2>
+                    <h3 class="jp-text" style="font-size: clamp(2rem, 3vw, 2.5rem); color: var(--text-black);" data-i18n="chal.title">解決できる課題</h3>
+                </header>
+
+                <div class="accordion-container" style="max-width: 800px; margin: 0 auto;">
+                    <!-- Accordion Item 1 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            <span class="jp-text" data-i18n="chal.1.q">クレーンから異音や振動が発生している</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-content-inner">
+                                <p class="jp-text" data-i18n="chal.1.a">ベアリングの摩耗やギヤの不具合が疑われます。当社のエンジニアが精密診断を行い、最短で修理対応いたします。重症化する前の早期発見がコスト削減に繋がります。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 2 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            <span class="jp-text" data-i18n="chal.2.q">性能検査・法定点検の管理が煩雑で困っている</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-content-inner">
+                                <p class="jp-text" data-i18n="chal.2.a">点検記録簿の作成から、労働基準監督署への性能検査受検手続きまで一括で代行可能です。京都府知事許可業者として、貴社のコンプライアンスを完全にサポートします。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 3 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            <span class="jp-text" data-i18n="chal.3.q">廃盤になった古いクレーンの部品が手に入らない</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-content-inner">
+                                <p class="jp-text" data-i18n="chal.3.a">設計エンジニアとしての知見を活かし、現存しない部品の図面作成から加工、代用品の選定まで対応します。メーカーを問わず、クレーンの寿命を大幅に延ばすことが可能です。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section fade-on-scroll">
+            <div class="container">
+                <header style="text-align: center; margin-bottom: 4rem;">
+                    <h2 class="jp-text" style="color: var(--main-blue-static); font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: 500;" data-i18n="home.testi.badge">お客様の声</h2>
+                    <h3 style="font-size: clamp(2rem, 3vw, 2.5rem);" data-i18n="home.testi.title">実績と信頼</h3>
+                </header>
+
+                <div class="testimonial-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="quote-mark">"</div>
+                        <p class="testimonial-text jp-text" data-i18n="testi.1.quote">安全第一の姿勢と、迅速なメンテナンス対応にいつも助けられています。ホイスト商事さんのクレーン導入後、工場内の物流効率が劇的に向上しました。</p>
+                        <div class="testimonial-author">
+                            <img src="assets/images/avatar_tanaka.webp" class="author-avatar" style="object-fit: cover;" alt="田中 健一">
+                            <div class="author-info">
+                                <h4 class="jp-text" data-i18n="testi.1.name">田中 健一</h4>
+                                <span class="author-title jp-text" data-i18n="testi.1.title">製造部長, 株式会社アペックス工機</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-mark">"</div>
+                        <p class="testimonial-text jp-text" data-i18n="testi.2.quote">法令点検の細やかさが他社とは違います。指摘事項だけでなく、予防保全の観点から適切なアドバイスをいただけるので、安心して現場を任せられます。</p>
+                        <div class="testimonial-author">
+                            <img src="assets/images/avatar_sato.webp" class="author-avatar" style="object-fit: cover;" alt="佐藤 美咲">
+                            <div class="author-info">
+                                <h4 class="jp-text" data-i18n="testi.2.name">佐藤 美咲</h4>
+                                <span class="author-title jp-text" data-i18n="testi.2.title">設備管理責任者, グローバル物流サービス</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-mark">"</div>
+                        <p class="testimonial-text jp-text" data-i18n="testi.3.quote">複雑な構造の工場でしたが、現地調査から緻密な設計まで完璧に対応していただきました。ミリ単位の精度に、職人のプライドを感じます。</p>
+                        <div class="testimonial-author">
+                            <img src="assets/images/avatar_yamada.webp" class="author-avatar" style="object-fit: cover;" alt="山田 太郎">
+                            <div class="author-info">
+                                <h4 class="jp-text" data-i18n="testi.3.name">山田 太郎</h4>
+                                <span class="author-title jp-text" data-i18n="testi.3.title">工場長, 京都精機株式会社</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" aria-label="Previous testimonial">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    <div class="slider-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="slider-btn next-btn" aria-label="Next testimonial">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container fade-on-scroll">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="45">0</span><span class="stat-suffix">+</span>
+                        </div>
+                        <div class="stat-label jp-text" data-i18n="home.stats.years">京都での実績（年）</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="1200">0</span><span class="stat-suffix">+</span>
+                        </div>
+                        <div class="stat-label jp-text" data-i18n="home.stats.inspections">年間点検件数</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+                        </div>
+                        <div class="stat-label jp-text" data-i18n="home.stats.cranes">製造実績（台）</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                        </div>
+                        <div class="stat-label jp-text" data-i18n="home.stats.safety">安全保証</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Supported Brands Section -->
+        <section class="brands-section bg-light-grey fade-on-scroll">
+            <div class="container">
+                <header style="text-align: center; margin-bottom: 3rem;">
+                    <h2 class="jp-text" style="color: var(--main-blue-static); font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: 500;" data-i18n="brands.badge">対応メーカー</h2>
+                    <p style="color: var(--text-gray); font-size: 1.1rem; max-width: 600px; margin: 0 auto;" class="jp-text" data-i18n="brands.desc">国内の主要ホイストメーカーの部品手配、メンテナンス、点検に対応しております。</p>
+                </header>
+
+                    <div class="brands-grid">
+                    <!-- Mitsubishi -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_mitsubishi.webp" alt="Mitsubishi Electric">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.1">三菱電機</span>
+                    </div>
+                    <!-- Kito -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_kito.webp" alt="KITO">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.2">キトー</span>
+                    </div>
+                    <!-- Hitachi -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_hitachi.webp" alt="Hitachi">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.3">日立製作所</span>
+                    </div>
+                    <!-- Nippon Hoist -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_nipponhoist.webp" alt="Nippon Hoist">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.4">日本ホイスト</span>
+                    </div>
+                    <!-- Kamiuchi -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_kamiuchi.webp" alt="Kamiuchi">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.5">神内電機製作所</span>
+                    </div>
+                    <!-- Elephant -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="photos/elephant 220x320px.png" alt="Elephant">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.6">象印チェンブロック</span>
+                    </div>
+                </div>
+
+                <div class="brands-note-wrapper">
+                    <p class="brands-note jp-text" data-i18n="brands.note">生産終了モデルや海外メーカーの部品調達・加工にも対応いたします。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Address -->
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">Hoist <span>Shoji</span></a>
+                    <p class="jp-text" data-i18n="footer.address">
+                        〒613-0024<br>
+                        京都府久世郡久御山町
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4 data-i18n="footer.nav">Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html" data-i18n="nav.services">事業内容</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">会社概要</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Legal Licenses -->
+                <div class="footer-col">
+                    <h4 class="jp-text" data-i18n="footer.legal">許認可・登録</h4>
+                    <ul>
+                        <li class="jp-text" data-i18n="footer.license1" style="color: #a1a1a6;">製造許可 第08-01/03号</li>
+                        <li class="jp-text" data-i18n="footer.license2" style="color: #a1a1a6;">建設業許可 第42881号</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Emergency Button -->
+                <div class="footer-col">
+                    <h4 data-i18n="footer.support">24/7 Support</h4>
+                    <p class="jp-text" data-i18n="footer.emergency_desc" style="font-size: 0.85rem; margin-bottom: 1rem;">クレーンの緊急トラブルに24時間対応いたします。</p>
+                    <a href="tel:090-3616-3247" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 1rem 0;" data-i18n="footer.emergency_btn">
+                        緊急対応ダイヤル
+                    </a>
+                </div>
+            </div>
+
+            <!-- Responsive Map Placeholder -->
+            <div class="footer-map-container" aria-label="Map location of Hoist Shoji in Kumiyama, Kyoto">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.600992282581!2d135.73874621158748!3d34.89136457273934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60011b0003a009bb%3A0x98f703576e947faa!2sHoist%20Shoji%20Co.%2C%20Ltd!5e0!3m2!1sen!2sjp!4v1774324394170!5m2!1sen!2sjp" width="100%" height="250" style="border:0; display: block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer.rights">&copy; 2026 Hoist Shoji Co., Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Hoist Shoji</title>
+    <meta name="description" content="Manufacturing, Sales, Installation, and Inspection services by Hoist Shoji.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .service-header {
+            padding-top: calc(80px + var(--spacing-lg));
+            padding-bottom: var(--spacing-lg);
+            background-color: var(--bg-color);
+            text-align: center;
+        }
+        .services-list {
+            padding: var(--spacing-lg) 0;
+        }
+        .service-item {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-xl);
+            background: white;
+            border-radius: var(--border-radius-lg);
+            padding: var(--spacing-md);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.02);
+            transition: transform var(--transition-normal);
+        }
+        .service-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.05);
+        }
+        .service-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        .service-content {
+            flex: 1;
+            min-width: 300px;
+            padding: 1rem;
+        }
+        .service-image-placeholder {
+            flex: 1;
+            min-width: 300px;
+            height: 350px;
+            background: linear-gradient(135deg, #f5f5f7 0%, #e1e1e3 100%);
+            border-radius: calc(var(--border-radius-lg) - 8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #a1a1a6;
+            font-weight: 500;
+            overflow: hidden;
+            position: relative;
+        }
+        .service-image-placeholder svg {
+            width: 80px;
+            height: 80px;
+            stroke: #d2d2d7;
+            stroke-width: 1;
+        }
+        .license-badge {
+            display: inline-block;
+            background-color: rgba(230, 179, 37, 0.15);
+            color: #b58810;
+            padding: 0.4rem 1rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            font-family: var(--font-jp);
+            letter-spacing: 0.05em;
+        }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            margin-left: auto;
+        }
+        .service-card {
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: var(--border-radius-lg);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--main-blue-static);
+        }
+    </style>
+</head>
+<body>
+    <div class="emergency-bar">
+        <a href="tel:090-3616-3247">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span class="jp-text" data-i18n="nav.emergency">緊急対応・サポート: 090-3616-3247</span>
+        </a>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <span class="jp-text" data-i18n="nav.company.name"><span>Hoist</span> Shoji</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">ホーム</a></li>
+                <li><a href="services.html" class="active" data-i18n="nav.services">事業内容</a></li>
+                <li><a href="about.html" data-i18n="nav.about">会社概要</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">お問い合わせ</a></li>
+                <li class="nav-actions">
+                    <button class="lang-switcher" id="langToggle">EN</button>
+                </li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <header class="service-header fade-on-scroll">
+            <div class="container">
+                <h1 class="jp-text" style="color: var(--main-blue-static); font-size: 1.5rem; margin-bottom: 0.5rem; font-weight: 500;" data-i18n="svc.title.badge">事業内容</h1>
+                <h2 style="font-size: clamp(2.5rem, 4vw, 3.5rem);" data-i18n="svc.title.main">私たちのサービス</h2>
+                <div style="width: 40px; height: 3px; background-color: var(--accent-gold); margin: 1.5rem auto 0; border-radius: 2px;"></div>
+            </div>
+        </header>
+
+        <section class="services-list">
+            <div class="container">
+                
+                <!-- Manufacturing -->
+                <div class="service-item fade-on-scroll">
+                    <div class="service-content">
+                        <h2 class="jp-text" style="font-size: 1.5rem; margin-bottom: 0.25rem;" data-i18n="svc.mfg.badge">クレーン製造</h2>
+                        <h3 style="font-size: 2rem; color: var(--main-blue-static); margin-bottom: 1rem;" data-i18n="svc.mfg.title">製造</h3>
+                        <p style="color: var(--text-gray); font-size: 1.1rem; line-height: 1.7;" data-i18n="svc.mfg.desc">お客様の施設の具体的な要件に合わせて、高品質なホイストクレーンを設計・製造いたします。初期のコンサルティングから最終生産に至るまで、当社のエンジニアリングチームがすべての吊り上げ能力において最適な性能、耐久性、そして安全性を保証いたします。</p>
+                    </div>
+                    <div class="service-image-placeholder" style="background: none; overflow: hidden; border-radius: 20px;">
+                        <img src="assets/images/exp_mfg.webp" alt="Crane Manufacturing" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                    </div>
+                </div>
+
+                <!-- Sales -->
+                <div class="service-item fade-on-scroll">
+                    <div class="service-content">
+                        <h2 class="jp-text" style="font-size: 1.5rem; margin-bottom: 0.25rem;" data-i18n="svc.sales.badge">クレーン販売</h2>
+                        <h3 style="font-size: 2rem; color: var(--main-blue-static); margin-bottom: 1rem;" data-i18n="svc.sales.title">販売</h3>
+                        <p style="color: var(--text-gray); font-size: 1.1rem; line-height: 1.7;" data-i18n="svc.sales.desc">主要ホイストブランドの正規代理店として、一般的な吊り上げ機器から特殊な用途の機器まで幅広く提供しております。お客様の荷役ニーズに対し、最も効率的でコストパフォーマンスに優れたシステムを専門家がご提案いたします。</p>
+                    </div>
+                    <div class="service-image-placeholder" style="background: none; overflow: hidden; border-radius: 20px;">
+                        <img src="assets/images/sales_person.webp" alt="Crane Sales" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                    </div>
+                </div>
+
+                <!-- Installation -->
+                <div class="service-item fade-on-scroll">
+                    <div class="service-content">
+                        <h2 class="jp-text" style="font-size: 1.5rem; margin-bottom: 0.25rem;" data-i18n="svc.inst.badge">設置工事</h2>
+                        <h3 style="font-size: 2rem; color: var(--main-blue-static); margin-bottom: 1rem;" data-i18n="svc.inst.title">設置</h3>
+                        <p style="color: var(--text-gray); font-size: 1.1rem; line-height: 1.7;" data-i18n="svc.inst.desc">専門的かつ確実な設置は、機器の安全性と長寿命化にとって極めて重要です。業界基準および法令を厳格に遵守し、当社の認定技術者が精密かつ安全な設置作業を全面的に実施いたします。</p>
+                        <div class="license-badge" data-i18n="profile.lic.val1">とび・土工工事業 許可番号：第42881号</div>
+                    </div>
+                    <div class="service-image-placeholder" style="background: none; overflow: hidden; border-radius: 20px;">
+                        <img src="assets/images/exp_maint.webp" alt="Crane Maintenance" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                    </div>
+                </div>
+
+                <!-- Inspection -->
+                <div class="service-item fade-on-scroll">
+                    <div class="service-content">
+                        <h2 class="jp-text" style="font-size: 1.5rem; margin-bottom: 0.25rem;" data-i18n="svc.insp.badge">保守・点検</h2>
+                        <h3 style="font-size: 2rem; color: var(--main-blue-static); margin-bottom: 1rem;" data-i18n="svc.insp.title">点検</h3>
+                        <p style="color: var(--text-gray); font-size: 1.1rem; line-height: 1.7;" data-i18n="svc.insp.desc">定期的なメンテナンスは、機器の信頼性維持と安全法規の遵守に不可欠です。予期せぬ稼働停止を防ぎ、お客様の業務が円滑に進行するよう、総合的な点検プログラム、迅速な修理サービス、および予防保全をご提供しております。</p>
+                        <div class="license-badge" data-i18n="profile.lic.val2">クレーン等性能検査代行 許可番号：08-01/03</div>
+                    </div>
+                    <div class="service-image-placeholder" style="background: none; overflow: hidden; border-radius: 20px;">
+                        <img src="assets/images/overhead_insp.webp" alt="Crane Inspection" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Service Flow Timeline -->
+        <section class="service-flow">
+            <div class="container fade-on-scroll">
+                <header style="text-align: center; margin-bottom: 3rem;">
+                    <h2 class="jp-text" style="color: var(--main-blue-static); font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: 500;" data-i18n="svc.flow.title.badge">導入の流れ</h2>
+                    <h3 style="font-size: clamp(2rem, 3vw, 2.5rem);" data-i18n="svc.flow.title.main">サービスフロー</h3>
+                </header>
+
+                <div class="timeline">
+                    <!-- Step 1 -->
+                    <div class="timeline-item fade-on-scroll">
+                        <div class="timeline-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                        </div>
+                        <div class="timeline-content">
+                            <h4 data-i18n="svc.flow.1.title">1. お問い合わせ・ご相談</h4>
+                            <p data-i18n="svc.flow.1.desc">お客様のご要望や現在の課題について、専門スタッフが丁寧にお伺いいたします。</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="timeline-item fade-on-scroll">
+                        <div class="timeline-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        </div>
+                        <div class="timeline-content">
+                            <h4 data-i18n="svc.flow.2.title">2. 現地調査・お見積り</h4>
+                            <p data-i18n="svc.flow.2.desc">エンジニアが現場に赴き、設置環境や条件を詳細に確認した上で最適なプランをご提案します。</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="timeline-item fade-on-scroll">
+                        <div class="timeline-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                        </div>
+                        <div class="timeline-content">
+                            <h4 data-i18n="svc.flow.3.title">3. 設計・製造</h4>
+                            <p data-i18n="svc.flow.3.desc">ご承認いただいた設計図に基づき、自社工場にてミリ単位の精度で確実な製造を行います。</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="timeline-item fade-on-scroll">
+                        <div class="timeline-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><path d="M13 8l2 2 4-4"></path></svg>
+                        </div>
+                        <div class="timeline-content">
+                            <h4 data-i18n="svc.flow.4.title">4. 設置工事</h4>
+                            <p data-i18n="svc.flow.4.desc">熟練の有資格者が安全第一で迅速かつ正確な据え付け工事を実施いたします。</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="timeline-item fade-on-scroll">
+                        <div class="timeline-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <div class="timeline-content">
+                            <h4 data-i18n="svc.flow.5.title">5. アフター・保守点検</h4>
+                            <p data-i18n="svc.flow.5.desc">導入後も法令に則った定期点検やメンテナンスを通じて、永く安全にご利用いただけるようサポートします。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="fade-on-scroll" style="background-color: var(--main-blue-static); padding: 5rem 0; text-align: center; border-radius: 30px; margin: 0 1rem 4rem;">
+            <div class="container">
+                <h2 style="color: white; font-size: 2.5rem; margin-bottom: 1rem;" data-i18n="svc.cta.title">現場の効率化をご検討ですか？</h2>
+                <p style="margin: 0 auto 2.5rem; color: rgba(255,255,255,0.8); font-size: 1.2rem; max-width: 600px;" data-i18n="svc.cta.desc">マテリアルハンドリング（荷役）のニーズについて、ぜひ弊社の専門チームにご相談ください。</p>
+                <a href="contact.html" class="btn btn-accent" style="padding: 1rem 2.5rem; font-size: 1.1rem; box-shadow: 0 10px 20px rgba(0,0,0,0.1);" data-i18n="btn.consult">専門家に相談する</a>
+            </div>
+        </section>
+        <!-- Supported Brands Section -->
+        <section class="brands-section bg-light-grey fade-on-scroll">
+            <div class="container">
+                <header style="text-align: center; margin-bottom: 3rem;">
+                    <h2 class="jp-text" style="color: var(--main-blue-static); font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: 500;" data-i18n="brands.badge">対応メーカー</h2>
+                    <p style="color: var(--text-gray); font-size: 1.1rem; max-width: 600px; margin: 0 auto;" class="jp-text" data-i18n="brands.desc">国内の主要ホイストメーカーの部品手配、メンテナンス、点検に対応しております。</p>
+                </header>
+
+                <div class="brands-grid">
+                    <!-- Mitsubishi -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_mitsubishi.webp" alt="Mitsubishi Electric">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.1">三菱電機</span>
+                    </div>
+                    <!-- Kito -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_kito.webp" alt="KITO">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.2">キトー</span>
+                    </div>
+                    <!-- Hitachi -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_hitachi.webp" alt="Hitachi">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.3">日立製作所</span>
+                    </div>
+                    <!-- Nippon Hoist -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_nipponhoist.webp" alt="Nippon Hoist">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.4">日本ホイスト</span>
+                    </div>
+                    <!-- Kamiuchi -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="assets/images/logo_kamiuchi.webp" alt="Kamiuchi">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.5">神内電機製作所</span>
+                    </div>
+                    <!-- Elephant -->
+                    <div class="brand-card">
+                        <div class="brand-logo" aria-hidden="true">
+                            <img src="photos/elephant 220x320px.png" alt="Elephant">
+                        </div>
+                        <span class="jp-text brand-name" data-i18n="brands.6">象印チェンブロック</span>
+                    </div>
+                </div>
+
+                <div class="brands-note-wrapper">
+                    <p class="brands-note jp-text" data-i18n="brands.note">生産終了モデルや海外メーカーの部品調達・加工にも対応いたします。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Address -->
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">Hoist <span>Shoji</span></a>
+                    <p class="jp-text" data-i18n="footer.address">
+                        〒613-0024<br>
+                        京都府久世郡久御山町
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4 data-i18n="footer.nav">Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html" data-i18n="nav.services">事業内容</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">会社概要</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Legal Licenses -->
+                <div class="footer-col">
+                    <h4 class="jp-text" data-i18n="footer.legal">許認可・登録</h4>
+                    <ul>
+                        <li class="jp-text" data-i18n="footer.license1" style="color: #a1a1a6;">製造許可 第08-01/03号</li>
+                        <li class="jp-text" data-i18n="footer.license2" style="color: #a1a1a6;">建設業許可 第42881号</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Emergency Button -->
+                <div class="footer-col">
+                    <h4 data-i18n="footer.support">24/7 Support</h4>
+                    <p class="jp-text" data-i18n="footer.emergency_desc" style="font-size: 0.85rem; margin-bottom: 1rem;">クレーンの緊急トラブルに24時間対応いたします。</p>
+                    <a href="tel:090-3616-3247" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 1rem 0;" data-i18n="footer.emergency_btn">
+                        緊急対応ダイヤル
+                    </a>
+                </div>
+            </div>
+
+            <!-- Responsive Map Placeholder -->
+            <div class="footer-map-container" aria-label="Map location of Hoist Shoji in Kumiyama, Kyoto">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.600992282581!2d135.73874621158748!3d34.89136457273934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60011b0003a009bb%3A0x98f703576e947faa!2sHoist%20Shoji%20Co.%2C%20Ltd!5e0!3m2!1sen!2sjp!4v1774324394170!5m2!1sen!2sjp" width="100%" height="250" style="border:0; display: block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer.rights">&copy; 2026 Hoist Shoji Co., Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

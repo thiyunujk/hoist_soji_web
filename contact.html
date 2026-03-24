@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Hoist Shoji</title>
+    <meta name="description" content="Get in touch with Hoist Shoji Co., Ltd. Call us at 075-757-8188 or send us a message.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-header {
+            padding-top: calc(80px + var(--spacing-lg));
+            padding-bottom: var(--spacing-md);
+            background-color: var(--bg-color);
+            text-align: center;
+        }
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+            padding: var(--spacing-md) 0 var(--spacing-xl);
+            align-items: flex-start;
+        }
+        .contact-card {
+            background-color: white;
+            padding: 3rem;
+            border-radius: var(--border-radius-lg);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+            margin-bottom: 2rem;
+        }
+        .contact-info {
+            background: white;
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius-lg);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+            height: 100%;
+        }
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+            gap: 1.5rem;
+        }
+        .info-icon {
+            width: 48px;
+            height: 48px;
+            background-color: rgba(30, 129, 176, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--main-blue-static);
+            flex-shrink: 0;
+        }
+        .contact-form {
+            background: white;
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius-lg);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--text-black);
+        }
+        .form-control {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+            background-color: #fafafc;
+        }
+        .form-control:focus {
+            outline: none;
+            border-color: var(--main-blue-static);
+            box-shadow: 0 0 0 3px rgba(30, 129, 176, 0.1);
+            background-color: white;
+        }
+        textarea.form-control {
+            resize: vertical;
+            min-height: 150px;
+        }
+        
+        @media (max-width: 800px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            margin-left: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="emergency-bar">
+        <a href="tel:090-3616-3247">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span class="jp-text" data-i18n="nav.emergency">緊急対応・サポート: 090-3616-3247</span>
+        </a>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <span class="jp-text" data-i18n="nav.company.name"><span>Hoist</span> Shoji</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">ホーム</a></li>
+                <li><a href="services.html" data-i18n="nav.services">事業内容</a></li>
+                <li><a href="about.html" data-i18n="nav.about">会社概要</a></li>
+                <li><a href="contact.html" class="active" data-i18n="nav.contact">お問い合わせ</a></li>
+                <li class="nav-actions">
+                    <button class="lang-switcher" id="langToggle">EN</button>
+                </li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <header class="contact-header fade-on-scroll">
+            <div class="container">
+                <h1 class="jp-text" style="color: var(--main-blue-static); font-size: 1.5rem; margin-bottom: 0.5rem; font-weight: 500;" data-i18n="contact.title.badge">お問い合わせ</h1>
+                <h2 style="font-size: clamp(2.5rem, 4vw, 3.5rem);" data-i18n="contact.title.main">ご連絡窓口</h2>
+                <div style="width: 40px; height: 3px; background-color: var(--accent-gold); margin: 1.5rem auto 0; border-radius: 2px;"></div>
+            </div>
+        </header>
+
+        <section>
+            <div class="container contact-container">
+                
+                <!-- Contact Information -->
+                <div class="contact-info fade-on-scroll">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 2rem;" data-i18n="contact.getintouch.title">お問い合わせ</h3>
+                    <p style="color: var(--text-gray); margin-bottom: 3rem; line-height: 1.7;" data-i18n="contact.getintouch.desc">
+                        新規設置のご相談、保守点検のお見積もり、その他ご不明な点がございましたら、お気軽に専門スタッフまでお問い合わせください。
+                    </p>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="jp-text" style="margin-bottom: 0.25rem;" data-i18n="contact.phone.label">電話番号</h4>
+                            <a href="tel:075-757-8188" style="font-size: 1.25rem; font-weight: 600; color: var(--text-black);">075-757-8188</a>
+                            <p style="color: var(--text-gray); font-size: 0.9rem; margin-top: 0.25rem;" data-i18n="contact.phone.hours">営業時間: 月〜金 9:00 - 17:00</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div>
+                            <h4 class="jp-text" style="margin-bottom: 0.25rem;" data-i18n="contact.address.label">所在地</h4>
+                            <p class="jp-text" style="color: var(--text-gray); line-height: 1.6;" data-i18n="contact.address.val">
+                                〒613-0024<br>
+                                京都府久世郡久御山町<br>
+                                株式会社ホイスト商事
+                            </p>
+                            <a href="#" style="display: inline-block; margin-top: 0.5rem; font-size: 0.9rem; font-weight: 500;" data-i18n="contact.address.link">Google Mapsで見る &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form fade-on-scroll">
+                    <h3 id="formTitle" style="font-size: 1.8rem; margin-bottom: 2rem;" data-i18n="contact.form.title">メッセージを送信</h3>
+                    <form id="contactForm" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name" class="form-label jp-text" data-i18n="contact.form.name">お名前 / 貴社名</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label jp-text" data-i18n="contact.form.email">メールアドレス</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label jp-text" data-i18n="contact.form.phone">電話番号（任意）</label>
+                            <input type="tel" id="phone" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label jp-text" data-i18n="contact.form.subject">件名</label>
+                            <select id="subject" class="form-control" required style="appearance: auto;">
+                                <option value="" disabled selected data-i18n="contact.form.opt.default">お問い合わせ内容を選択してください</option>
+                                <option value="manufacturing" data-i18n="contact.form.opt.mfg">製造について</option>
+                                <option value="sales" data-i18n="contact.form.opt.sales">販売について</option>
+                                <option value="installation" data-i18n="contact.form.opt.inst">設置工事について</option>
+                                <option value="inspection" data-i18n="contact.form.opt.insp">保守・点検について</option>
+                                <option value="other" data-i18n="contact.form.opt.other">その他</option>
+                            </select>
+                        </div>
+                        <button type="submit" id="submitBtn" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                            <span id="submitText" data-i18n="contact.form.submit">送信する</span>
+                        </button>
+                    </form>
+
+                    <!-- Success Card (hidden by default) -->
+                    <div id="successCard" class="success-card" style="display: none; text-align: center; padding: 2rem 1rem;">
+                        <div class="success-icon" style="width: 80px; height: 80px; background-color: rgba(76, 175, 80, 0.1); color: #4CAF50; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <h3 class="jp-text" style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--text-black);" data-i18n="contact.success.title">送信完了</h3>
+                        <p class="jp-text" style="color: var(--text-gray); line-height: 1.6;" data-i18n="contact.success.desc">お問い合わせありがとうございます。お客様のメッセージは京都のエンジニアリングハブに送信されました。24時間以内に担当者よりご返信いたします。</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Address -->
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">Hoist <span>Shoji</span></a>
+                    <p class="jp-text" data-i18n="footer.address">
+                        〒613-0024<br>
+                        京都府久世郡久御山町
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4 data-i18n="footer.nav">Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html" data-i18n="nav.services">事業内容</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">会社概要</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Legal Licenses -->
+                <div class="footer-col">
+                    <h4 class="jp-text" data-i18n="footer.legal">許認可・登録</h4>
+                    <ul>
+                        <li class="jp-text" data-i18n="footer.license1" style="color: #a1a1a6;">製造許可 第08-01/03号</li>
+                        <li class="jp-text" data-i18n="footer.license2" style="color: #a1a1a6;">建設業許可 第42881号</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Emergency Button -->
+                <div class="footer-col">
+                    <h4 data-i18n="footer.support">24/7 Support</h4>
+                    <p class="jp-text" data-i18n="footer.emergency_desc" style="font-size: 0.85rem; margin-bottom: 1rem;">クレーンの緊急トラブルに24時間対応いたします。</p>
+                    <a href="tel:090-3616-3247" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 1rem 0;" data-i18n="footer.emergency_btn">
+                        緊急対応ダイヤル
+                    </a>
+                </div>
+            </div>
+
+            <!-- Responsive Map Placeholder -->
+            <div class="footer-map-container" aria-label="Map location of Hoist Shoji in Kumiyama, Kyoto">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.600992282581!2d135.73874621158748!3d34.89136457273934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60011b0003a009bb%3A0x98f703576e947faa!2sHoist%20Shoji%20Co.%2C%20Ltd!5e0!3m2!1sen!2sjp!4v1774324394170!5m2!1sen!2sjp" width="100%" height="250" style="border:0; display: block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer.rights">&copy; 2026 Hoist Shoji Co., Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
